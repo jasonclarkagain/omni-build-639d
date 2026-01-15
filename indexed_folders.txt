@@ -1,0 +1,2 @@
+/run/media/unknown/SSD/1
+/run/media/unknown/SSD/2
